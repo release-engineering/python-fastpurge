@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install RPM
-        run: sudo apt-get install -y rpm libkrb5-dev
+        run: sudo apt-get update && sudo apt-get install -y rpm libkrb5-dev
       - name: Setup Python
         uses: actions/setup-python@v4
         with:
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install RPM
-        run: sudo apt-get install -y rpm libkrb5-dev
+        run: sudo apt-get update && sudo apt-get install -y rpm libkrb5-dev
       - name: Setup Python
         uses: actions/setup-python@v4
         with:
@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install RPM
-        run: sudo apt-get install -y rpm libkrb5-dev
+        run: sudo apt-get update && sudo apt-get install -y rpm libkrb5-dev
       - name: Setup Python
         uses: actions/setup-python@v4
         with:
@@ -50,7 +50,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install RPM
-        run: sudo apt-get install -y rpm libkrb5-dev
+        run: sudo apt-get update && sudo apt-get install -y rpm libkrb5-dev
       - name: Setup Python
         uses: actions/setup-python@v4
         with:
@@ -66,7 +66,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install RPM
-        run: sudo apt-get install -y rpm libkrb5-dev
+        run: sudo apt-get update && sudo apt-get install -y rpm libkrb5-dev
       - name: Setup Python
         uses: actions/setup-python@v4
         with:
@@ -95,7 +95,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install RPM
-        run: sudo apt-get install -y rpm libkrb5-dev
+        run: sudo apt-get update && sudo apt-get install -y rpm libkrb5-dev
       - name: Setup Python
         uses: actions/setup-python@v4
         with:
