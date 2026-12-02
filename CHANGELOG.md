@@ -9,6 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - n/a
 
+# 1.1.0 - 2026-12-02
+
+### Fixed
+
+- Retries now re-sign the request with a fresh EdgeGrid signature on each
+  attempt, fixing failures with Akamai's "Invalid timestamp" error when a
+  retry fell outside the ~30-second signature window.
+
+### Changed
+
+- Retryable HTTP statuses are now an explicit allowlist (default: 400, 429,
+  500–599), configurable via the `FAST_PURGE_RETRY_STATUSES` environment
+  variable as a comma-separated list of codes and/or inclusive ranges
+  (e.g. `"429,500-599"`). Non-listed statuses (e.g. 401, 403, 404) now fail
+  fast rather than burning through the retry budget.
+
 # 1.0.6 - 2025-07-22
 
 ### Changed
