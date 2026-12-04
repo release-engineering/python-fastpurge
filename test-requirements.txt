@@ -1,6 +1,6 @@
 pytest
 requests-mock
-mock
+mock;python_version < '3.3'
 bandit==1.7.5;python_version > '3'
 # bandit 1.7.5 imports pbr at runtime but doesn't declare it as a dependency,
 # so a clean resolve omits it -> "ModuleNotFoundError: No module named 'pbr'".
